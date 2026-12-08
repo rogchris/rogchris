@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="t d">
+  <title id="t">Christian Lukowski – Junior AI Engineer (Python)</title>
+  <desc id="d">Offen für den Berufseinstieg, verfügbar ab sofort. Python, KI-Agenten und MCP. Raum Heilbronn / Neckar-Odenwald.</desc>
+  <rect width="1280" height="300" rx="16" fill="#09090b"/>
+  <rect x="0.5" y="0.5" width="1279" height="299" rx="15.5" fill="none" stroke="#23232b"/>
+  <g font-family="Geist, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect x="64" y="56" width="412" height="34" rx="17" fill="#111114" stroke="#34343f"/>
+    <circle cx="86" cy="73" r="5" fill="#4ade80"/>
+    <text x="102" y="78.5" fill="#a1a1aa" font-size="15">Offen für den Berufseinstieg · verfügbar ab sofort</text>
+    <text x="62" y="162" fill="#ededef" font-size="56" font-weight="600" letter-spacing="-2.2">Christian Lukowski –</text>
+    <text x="62" y="222" fill="#8e8ea0" font-size="56" font-weight="600" letter-spacing="-2.2">Junior AI Engineer (Python)</text>
+  </g>
+  <g font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8e8ea0">
+    <text x="64" y="262">Python · KI-Agenten · MCP · Linux &amp; Docker</text>
+    <text x="1216" y="262" text-anchor="end" fill="#a99bff">lukowskis.de</text>
+  </g>
+  <rect x="1150" y="56" width="66" height="4" rx="2" fill="#7c6aff"/>
+</svg>
