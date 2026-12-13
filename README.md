@@ -2,9 +2,9 @@
   <img src="assets/header.svg" alt="Christian Lukowski – Junior AI Engineer (Python). Offen für den Berufseinstieg, verfügbar ab sofort." width="100%">
 </a>
 
-Ich baue KI-Systeme, die im Alltag funktionieren: mit Gedächtnis, Tests, Backups und klaren Grenzen.
+Ich bin Christian. Ich arbeite gerade viel mit Python, n8n und KI-Assistenten. Wenn ich bei einem Projekt von Claude zu Codex gewechselt bin, musste ich oft erst mal erklären, was ich schon gemacht hatte und warum. Das hat mich genervt. Deshalb habe ich BIG BRAIN gebaut.
 
-Python, KI-Agenten und das Model Context Protocol (MCP) – vom ersten Prototyp bis zum Betrieb auf dem eigenen Server. Die Umschulung zum Fachinformatiker für Anwendungsentwicklung habe ich abgeschlossen, die IHK-Prüfung folgt im April 2027.
+Meine Umschulung zum Fachinformatiker für Anwendungsentwicklung habe ich abgeschlossen. Die IHK-Projektprüfung und Teil 1 sind bestanden. Im April 2027 steht noch der schriftliche Teil 2 an. Ich suche ab sofort eine Vollzeitstelle in der Python-Entwicklung, in der Automatisierung oder mit KI-Anwendungen im Raum Heilbronn und Neckar-Odenwald, gerne auch remote.
 
 **Raum Heilbronn / Neckar-Odenwald · vor Ort, hybrid oder remote · Vollzeit · ab sofort**
 
@@ -12,7 +12,7 @@ Python, KI-Agenten und das Model Context Protocol (MCP) – vom ersten Prototyp 
 
 ## Hauptprojekt: BIG BRAIN
 
-Persistentes Gedächtnis für KI-Assistenten, im produktiven Eigenbetrieb. Ein selbst entwickelter MCP-Server, über den Claude, ChatGPT und Codex auf eine gemeinsame, projektübergreifende Wissensbasis zugreifen – Wissen abrufen, neue Erkenntnisse speichern, frühere Entscheidungen nachschlagen.
+BIG BRAIN ist mein MCP-Server für gemeinsame Projektnotizen. Claude, ChatGPT und Codex können dort nachlesen, was ich schon entschieden habe, und neue Notizen ablegen. Der Server läuft bei mir auf eigener Infrastruktur. Nachts prüft ein Job die gespeicherten Notizen auf mögliche Widersprüche. Ich schaue mir die Vorschläge an und entscheide, was ich übernehme.
 
 - **Dreaming Engine:** findet nachts Widersprüche im gespeicherten Wissen und schlägt Konsolidierungen vor – übernommen wird erst nach meiner Freigabe.
 - **Sicherheit:** OAuth 2.0 über Auth0, projektbezogene Berechtigungen, Container mit Read-only-Dateisystem und Least-Privilege-Prinzip.
@@ -47,7 +47,9 @@ Weitere Projekte – Nextcloud AI Organizer, eigene Cloud-Infrastruktur mit Terr
 
 <br>
 
-Junior AI Engineer (Python) based near Heilbronn, Germany – open to on-site, hybrid or remote roles, available now. I build AI systems that hold up in daily use: with memory, tests, backups and clear boundaries. My main project, **BIG BRAIN**, is a self-built MCP server that gives Claude, ChatGPT and Codex a shared, persistent knowledge base, running in production on my own infrastructure. Retraining as an IT specialist for application development completed; final IHK exam in April 2027.
+I often had to explain the same project decisions when I switched from Claude to Codex. That got old pretty quickly, so I built BIG BRAIN. It runs on my own server and lets Claude, ChatGPT and Codex read the same project notes through MCP.
+
+I’ve finished my retraining in application development. I passed the IHK project assessment and Part 1, and my remaining written exam is in April 2027. I’m based near Heilbronn, Germany, and available now for full-time junior roles in Python development, automation or AI applications. I’m open to on-site, hybrid and remote work.
 
 [Portfolio (EN)](https://lukowskis.de/en) · [LinkedIn](https://www.linkedin.com/in/christian-l-03b023326) · [Email](mailto:kontakt@lukowskis.de)
 
