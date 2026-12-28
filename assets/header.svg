@@ -1,18 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-labelledby="t d">
-  <title id="t">Christian Lukowski – Junior AI Engineer (Python)</title>
-  <desc id="d">Offen für den Berufseinstieg, verfügbar ab sofort. Python, KI-Agenten und MCP. Raum Heilbronn / Neckar-Odenwald.</desc>
-  <rect width="1280" height="300" rx="16" fill="#09090b"/>
-  <rect x="0.5" y="0.5" width="1279" height="299" rx="15.5" fill="none" stroke="#23232b"/>
-  <g font-family="Geist, Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
-    <rect x="64" y="56" width="412" height="34" rx="17" fill="#111114" stroke="#34343f"/>
-    <circle cx="86" cy="73" r="5" fill="#4ade80"/>
-    <text x="102" y="78.5" fill="#a1a1aa" font-size="15">Offen für den Berufseinstieg · verfügbar ab sofort</text>
-    <text x="62" y="162" fill="#ededef" font-size="56" font-weight="600" letter-spacing="-2.2">Christian Lukowski –</text>
-    <text x="62" y="222" fill="#8e8ea0" font-size="56" font-weight="600" letter-spacing="-2.2">Junior AI Engineer (Python)</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="320" viewBox="0 0 1120 320" role="img" aria-labelledby="title desc">
+  <title id="title">Christian Lukowski — Softwareentwickler</title>
+  <desc id="desc">Python, Automatisierung, KI-Integration. Ein technisches Schaubild zeigt Code, Tests und Betrieb als zusammenhängenden Prozess.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#181c24"/><stop offset="1" stop-color="#0b1017"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#ffad75"/><stop offset="1" stop-color="#ed794f"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#5b6b7b" stroke-opacity=".14"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1120" height="320" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="320" fill="url(#bg)"/>
+    <path d="M720 0H1120V320H720Z" fill="url(#grid)"/>
+    <path d="M720 0V320" stroke="#34404e" stroke-dasharray="3 7"/>
+    <path d="M0 0H720" stroke="url(#line)" stroke-width="5"/>
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+      <text x="44" y="52" font-size="17" font-weight="600" letter-spacing="2.5" fill="#ffb38b">LUKOWSKI / DEVELOPMENT</text>
+      <text x="46" y="277" font-size="17" fill="#b9c3cf">PYTHON  /  AUTOMATISIERUNG  /  KI-INTEGRATION</text>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="42" y="134" font-size="66" font-weight="700" letter-spacing="-2.5" fill="#f3f5f8">Christian</text>
+      <text x="42" y="205" font-size="76" font-weight="700" letter-spacing="-3" fill="#f3f5f8">Lukowski.</text>
+      <text x="46" y="245" font-size="25" font-weight="500" fill="#ffb38b">Softwareentwickler</text>
+    </g>
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13">
+      <path d="M759 90H792V112H827M759 230H792V208H827M1014 160H1063" fill="none" stroke="#61728a" stroke-width="1.5"/>
+      <path d="M1009 160H1063" stroke="#ffad75" stroke-width="2" stroke-dasharray="5 5"/>
+      <circle cx="759" cy="90" r="4" fill="#ffad75"/><circle cx="759" cy="230" r="4" fill="#ffad75"/>
+      <circle cx="1063" cy="160" r="5" fill="#ffad75"/>
+      <rect x="827" y="83" width="182" height="154" rx="10" fill="#0c121a" stroke="#65758a"/>
+      <path d="M827 118H1009M827 158H1009M827 198H1009" stroke="#2e3a47"/>
+      <g fill="#b9c3cf"><text x="848" y="105" font-size="11" letter-spacing="1.3">ENGINEERING</text></g>
+      <g stroke="#ffad75" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m850 132-6 7 6 7m13-14 6 7-6 7m-5-17-4 20"/>
+        <path d="m845 178 6 6 13-13"/>
+        <rect x="845" y="210" width="19" height="15" rx="2"/><path d="M845 217H864M849 214H851M849 221H851"/>
+      </g>
+      <g fill="#eff3f7" font-size="15" font-weight="600"><text x="881" y="144">CODE</text><text x="881" y="184">TEST</text><text x="881" y="224">RUN</text></g>
+      <path d="M827 69H1009M827 251H1009" stroke="#415164" stroke-dasharray="2 6" fill="none"/>
+      <text x="827" y="56" fill="#91a2b7" letter-spacing="1.4" font-size="11">BUILD WITH INTENT</text>
+      <text x="1009" y="275" text-anchor="end" fill="#ffb38b" font-size="12">lukowskis.de</text>
+    </g>
   </g>
-  <g font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#8e8ea0">
-    <text x="64" y="262">Python · KI-Agenten · MCP · Linux &amp; Docker</text>
-    <text x="1216" y="262" text-anchor="end" fill="#a99bff">lukowskis.de</text>
-  </g>
-  <rect x="1150" y="56" width="66" height="4" rx="2" fill="#7c6aff"/>
+  <rect x=".5" y=".5" width="1119" height="319" rx="14" fill="none" stroke="#3b4654"/>
 </svg>
